@@ -1,6 +1,6 @@
 "use client";
 /*
-1. this is an app to edit workflow in the embeded images
+1. this is an app to edit workflow in the embedded images
 2. inputs:
   1. select comfyui output working_folder (working_folder selector)
   2. type prefix

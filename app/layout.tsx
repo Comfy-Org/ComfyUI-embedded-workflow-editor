@@ -15,8 +15,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "ComfyUI Embeded Workflow Editor",
-  description: "ComfyUI Embeded Workflow Editor",
+  title: "ComfyUI Embedded Workflow Editor",
+  description: "ComfyUI Embedded Workflow Editor",
 };
 
 export default function RootLayout({
